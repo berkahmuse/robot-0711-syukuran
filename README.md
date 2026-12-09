@@ -1,8 +1,8 @@
 # My Foot Is Owed Money
 
 [![make.fun](https://make.fun/badge/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8.svg)](https://make.fun/c/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8)
-[![rank](https://make.fun/badge/berkahmuse/robot-0711-syukuran/rank.svg)](https://make.fun/c/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8)
-[![reward](https://make.fun/badge/berkahmuse/robot-0711-syukuran/reward.svg)](https://make.fun/c/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8)
+[![rank](https://make.fun/badge/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8/berkahmuse/robot-0711-syukuran/rank.svg)](https://make.fun/c/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8)
+[![reward](https://make.fun/badge/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8/berkahmuse/robot-0711-syukuran/reward.svg)](https://make.fun/c/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8)
 
 Entry for the make.fun bounty [Funniest "I'm not a robot" proof wins](https://make.fun/c/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8): one funny sentence (max 25 words) proving the writer is not a robot or AI.
 
